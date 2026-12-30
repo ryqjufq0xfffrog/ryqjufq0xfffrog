@@ -7,7 +7,7 @@ A student programmer in Japan. A math nerd.
 
 ## My skills
 Generated with [offline_top_langs](https://github.com/ryqjufq0xfffrog/offline_top_langs)
-```
+<table><tr><td><pre>
 JavaScript        24.929KB   26.50%
 C                 20.538KB   21.83%
 HTML              10.154KB   10.79%
@@ -23,4 +23,6 @@ M4                 0.916KB    0.97%
 Makefile           0.564KB    0.60%
 ===================================
 Total             94.086KB
-```
+</pre></td><td>
+<img src="langstat.svg" style="display:block;float:right">
+</td></tr></table>
